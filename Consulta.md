@@ -4,27 +4,26 @@
 
 Es una función que no se almacena en un archivo de programa es decir que no tiene o se le asigna un nombre, pero se asocia con una variable cuyo tipo de datos es [function_handle] que actúa como un vinculo para indicar el uso de esta función anónima (https://es.mathworks.com/help/matlab/ref/function_handle.html).
 
-Diferencias entre funciones anónimas y funciones nombradas.
+ funciones anónimas y funciones nombradas.
 Sintaxis en Scala:
 
-Cómo se declara una función anónima.
-Ejemplos de sintaxis básica.
-Uso de funciones anónimas:
+## funciones nombradas.
 
-Pasar funciones anónimas como argumentos a otros métodos.
-Retornar funciones anónimas desde otros métodos.
-Closures en Scala:
+def nombrefuncion(parametro1: Tipo, parametro2: Tipo): TipoDeRetorno = {
+}
+def suma(a: Int, b: Int): Int = {
+  a + b
+}
+ ## funciones anónimas
+(parametro1: Tipo, parametro2: Tipo) => {
+}
 
-Concepto de cierre y cómo funcionan las funciones anónimas en este contexto.
-Ejemplos de closures en Scala.
-Funciones de orden superior:
+val suma = (a: Int, b: Int) => a + b
 
-Qué son y cómo se relacionan con las funciones anónimas.
-Ejemplos de funciones de orden superior que utilizan funciones anónimas.
-Uso con colecciones:
+### Trasformar función nombrada a anónima
 
-Métodos comunes de las colecciones (como map, filter, reduce) que aceptan funciones anónimas.
-Ejemplos prácticos usando colecciones.
-Comparación con otras lenguajes:
 
-Cómo se implementan las funciones anónimas en otros lenguajes de programación (como JavaScript o Python).
+def f (n : Int ) : Int = (1 to n).product
+
+val f: Int => Int = (n: Int) => (1 to n).product
+
