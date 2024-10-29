@@ -2,7 +2,7 @@
 
 ## Qué son las funciones anónimas.?
 
-Es una función que no se almacena en un archivo de programa es decir que no tiene o se le asigna un nombre, pero se asocia con una variable cuyo tipo de datos es [function_handle] que actúa como un vinculo para indicar el uso de esta función anónima (https://es.mathworks.com/help/matlab/ref/function_handle.html).
+Es una función que no se almacena en un archivo de programa es decir que no tiene o se le asigna un nombre, pero se asocia con una variable cuyo tipo de datos es [function_handle] que actúa como un vinculo para indicar el uso de esta función anónima 
 
  funciones anónimas y funciones nombradas.
 Sintaxis en Scala:
@@ -10,6 +10,7 @@ Sintaxis en Scala:
 ## funciones nombradas.
 
 def nombrefuncion(parametro1: Tipo, parametro2: Tipo): TipoDeRetorno = {
+
 }
 def suma(a: Int, b: Int): Int = {
   a + b
