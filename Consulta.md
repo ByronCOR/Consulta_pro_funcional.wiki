@@ -1,8 +1,8 @@
-Definición de funciones sin nombre:
+# FUNCIONES SIN NOMBRE
 
-Qué son las funciones anónimas.
+## Qué son las funciones anónimas.?
 
-Una función anónima es una función que no se almacena en un archivo de programa es decir que no tiene o se le asigna un nombre, pero se asocia con una variable cuyo tipo de datos es [function_handle] que actua como un vinculo para indicar el uso de esta funciocomoactua(https://es.mathworks.com/help/matlab/ref/function_handle.html).
+Es una función que no se almacena en un archivo de programa es decir que no tiene o se le asigna un nombre, pero se asocia con una variable cuyo tipo de datos es [function_handle] que actúa como un vinculo para indicar el uso de esta función anónima (https://es.mathworks.com/help/matlab/ref/function_handle.html).
 
 Diferencias entre funciones anónimas y funciones nombradas.
 Sintaxis en Scala:
